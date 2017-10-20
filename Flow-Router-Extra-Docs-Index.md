@@ -1,5 +1,3 @@
-### Flow-Router Extra Docs Index
-
 #### General tutorials:
  - [Quick Start](https://github.com/VeliovGroup/flow-router/blob/master/docs/quick-start.md)
  - [Templating](https://github.com/VeliovGroup/flow-router/blob/master/docs/templating.md)
