@@ -1,6 +1,6 @@
-## Flow-Router Extra Docs Index
+# Flow-Router Extra Docs Index
 
-### General tutorials:
+## General tutorials:
 
 - [Quick Start](https://github.com/VeliovGroup/flow-router/blob/master/docs/quick-start.md)
 - [Templating](https://github.com/VeliovGroup/flow-router/blob/master/docs/templating.md)
@@ -9,7 +9,7 @@
 - [Auto-scroll](https://github.com/VeliovGroup/flow-router/blob/master/docs/auto-scroll.md)
 - [React.js usage](https://github.com/VeliovGroup/flow-router/blob/master/docs/react.md)
 
-### Hooks (*in execution order*):
+## Hooks (*in execution order*):
 
 - [`.whileWaiting()` hook](https://github.com/VeliovGroup/flow-router/blob/master/docs/hooks/whileWaiting.md)
 - [`.waitOn()` hook](https://github.com/VeliovGroup/flow-router/blob/master/docs/hooks/waitOn.md)
@@ -21,7 +21,7 @@
 - [`.action()` hook](https://github.com/VeliovGroup/flow-router/blob/master/docs/hooks/action.md)
 - [`.triggersExit()` hooks](https://github.com/VeliovGroup/flow-router/blob/master/docs/hooks/triggersExit.md)
 
-### Helpers:
+## Helpers:
 
 - [`isActiveRoute` template helper](https://github.com/VeliovGroup/flow-router/blob/master/docs/helpers/isActiveRoute.md)
 - [`isActivePath` template helper](https://github.com/VeliovGroup/flow-router/blob/master/docs/helpers/isActivePath.md)
@@ -38,7 +38,7 @@
 - [`RouterHelpers` class](https://github.com/VeliovGroup/flow-router/blob/master/docs/helpers/RouterHelpers.md)
 - [`templatehelpers` package](https://github.com/VeliovGroup/Meteor-Template-helpers)
 
-### API:
+## API:
 
 - __General Methods:__
   - [`.go()` method](https://github.com/VeliovGroup/flow-router/blob/master/docs/api/go.md)
@@ -69,11 +69,11 @@
   - [`.wait()` method](https://github.com/VeliovGroup/flow-router/blob/master/docs/api/wait.md)
   - [`.initialize()` method](https://github.com/VeliovGroup/flow-router/blob/master/docs/api/initialize.md)
 
-### Related packages:
+## Related packages:
 
 - [ostrio:flow-router-title](https://github.com/VeliovGroup/Meteor-flow-router-title) - Reactive page title (`document.title`)
 - [ostrio:flow-router-meta](https://github.com/VeliovGroup/Meteor-flow-router-meta) - Per route `meta` tags, `script` and `link` (CSS), set per-route stylesheets and scripts
-- [staringatlights:fast-render](https://github.com/abecks/meteor-fast-render) - Fast Render can improve the initial load time of your app, giving you 2-10 times faster initial page loads.
+- [staringatlights:fast-render](https://github.com/abecks/meteor-fast-render) - Fast Render can improve the initial load time of your app, giving you 2-10 times faster initial page loads. [`fast-render` integration tutorial](https://github.com/VeliovGroup/flow-router/blob/master/docs/fast-render-integration.md)
 - [flean:flow-router-autoscroll](https://github.com/flean/flow-router-autoscroll) - Autoscroll for Flow Router
 - [mealsunite:flow-routing-extra](https://github.com/MealsUnite/flow-routing) - Add-on for User Accounts
 - [nxcong:flow-routing](https://github.com/cafe4it/flow-routing) - Add-on for User Accounts (alternative)
@@ -82,7 +82,7 @@
 - [krishaamer:flow-router-breadcrumb](https://github.com/krishaamer/flow-router-breadcrumb) - Easy way to add a breadcrumb with enough flexibility to your project (`flow-router-extra` edition)
 - [nicolaslopezj:router-layer](https://github.com/krishaamer/body-class) - Easily scope CSS by automatically adding the current template and layout names as classes on the body element
 
-### Support this project:
+## Support this project:
 
 This project wouldn't be possible without [ostr.io](https://ostr.io).
 
